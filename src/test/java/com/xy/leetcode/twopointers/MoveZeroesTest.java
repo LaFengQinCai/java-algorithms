@@ -1,4 +1,4 @@
-package com.xy.algorithms.twopointers;
+package com.xy.leetcode.twopointers;
 
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;

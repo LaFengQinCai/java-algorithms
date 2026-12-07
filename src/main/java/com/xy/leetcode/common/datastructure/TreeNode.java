@@ -1,4 +1,4 @@
-package com.xy.algorithms.common.datastructure;
+package com.xy.leetcode.common.datastructure;
 
 import java.util.ArrayDeque;
 import java.util.ArrayList;

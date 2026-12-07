@@ -1,4 +1,4 @@
-package com.xy.algorithms.hashtable;
+package com.xy.leetcode.hashtable;
 
 import java.util.ArrayList;
 import java.util.Arrays;

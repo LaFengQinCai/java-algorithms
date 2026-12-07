@@ -13,29 +13,41 @@ java-algorithms
 ├── .editorconfig               统一编码/缩进/换行
 ├── README.md                   工程约定（本文件）
 ├── docs/
-│   └── roadmap.md              Hot 100 路线图与打卡清单
+│   ├── roadmap.md              Hot 100 路线图与打卡清单
+│   └── java-from-cpp.md        C++ → Java 迁移速查
 └── src
-    ├── main/java/com/xy/algorithms
-    │   ├── common/datastructure    ListNode / TreeNode 等基础结构，全仓库唯一来源
-    │   ├── hashtable               哈希表
-    │   ├── twopointers             双指针
-    │   ├── slidingwindow           滑动窗口
-    │   ├── substring               子串
-    │   ├── array                   普通数组
-    │   ├── matrix                  矩阵
-    │   ├── linkedlist              链表
-    │   ├── binarytree              二叉树
-    │   ├── graph                   图论
-    │   ├── backtracking            回溯
-    │   ├── binarysearch            二分查找
-    │   ├── stack                   栈
-    │   ├── heap                    堆
-    │   ├── greedy                  贪心算法
-    │   ├── dynamicprogramming      动态规划
-    │   │   └── multidimensional    多维动态规划
-    │   └── technique               技巧
-    └── test/java/com/xy/algorithms 与 main 一一对应（不新建目录层级）
+    ├── main/java/com/xy
+    │   ├── leetcode/                   刷题题解（Hot 100，按 17 个专题分）
+    │   │   ├── hashtable/              TwoSum / GroupAnagrams
+    │   │   ├── twopointers/            MoveZeroes
+    │   │   ├── slidingwindow / substring / array / matrix
+    │   │   ├── linkedlist / binarytree / graph
+    │   │   ├── backtracking / binarysearch / stack / heap / greedy
+    │   │   ├── dynamicprogramming/     含 multidimensional 子包
+    │   │   ├── technique/
+    │   │   └── common/datastructure/   ListNode / TreeNode，全仓库唯一来源
+    │   ├── datastructure/              手写数据结构（对应 STL 容器）
+    │   │   ├── linear/                 动态数组、单/双链表、栈、队列、双端队列
+    │   │   ├── hash/                   哈希表（拉链法 / 开放寻址）、LRU
+    │   │   ├── heap/                   二叉堆、优先队列
+    │   │   ├── tree/                   二叉树遍历、BST、AVL、Trie
+    │   │   ├── graph/                  邻接表/矩阵、BFS/DFS、拓扑排序、最短路、MST
+    │   │   └── disjointset/            并查集
+    │   └── algorithm/                  手写算法（对应 C++ 的 algorithm 头文件）
+    │       ├── sort/                   9 种排序
+    │       ├── search/                 二分查找模板
+    │       ├── dynamicprogramming/     线性 / 背包 / 区间 / 树形 DP
+    │       ├── greedy/                 贪心模型
+    │       └── backtracking/           回溯模板
+    └── test/java/com/xy                与 main 一一对应
 ```
+
+> 三个平级包，职责互不重叠：
+> - `com.xy.leetcode` —— Hot 100 题解，按 17 个专题归类，题号见 `docs/roadmap.md`
+> - `com.xy.datastructure` —— 手写数据结构，对应 C++ 的 STL 容器
+> - `com.xy.algorithm` —— 手写算法，对应 C++ 的 `<algorithm>`
+>
+> 三者都是 `public` 类，跨包直接 `import` 调用即可，包不影响能否互相引用。
 
 ---
 
@@ -43,8 +55,8 @@ java-algorithms
 
 | 元素 | 规范 | 反例 | 正例 |
 | --- | --- | --- | --- |
-| 根包 | 反向域名 + 项目名，全小写 | `org.example`、`leetcode` | `com.xy.algorithms` |
-| 分类包 | 全小写、单数名词，不用连字符/下划线/数字 | `two_pointers`、`DP`、`topic1` | `twopointers`、`dynamicprogramming` |
+| 根包 | 反向域名，全小写 | `org.example`、`com.example` | `com.xy` |
+| 分类包 | 全小写、单数名词，不用连字符/下划线/数字 | `two_pointers`、`DP`、`topic1` | `com.xy.leetcode.twopointers`、`com.xy.datastructure.linear` |
 | 题解类 | PascalCase，用题目的英文名描述职责，**不加题号前缀** | `P0001TwoSum`、`LC1`、`Solution1` | `TwoSum`、`GroupAnagrams` |
 | 公共结构类 | PascalCase，与 LC 给定定义同名 | `Node1`、`MyTree` | `ListNode`、`TreeNode` |
 | 方法 | camelCase，动词开头，与题面方法签名保持一致 | `doIt`、`f`、`calc` | `twoSum`、`mergeTwoLists` |
@@ -61,10 +73,10 @@ java-algorithms
 
 ## 3. 单题标准结构
 
-主类（`src/main/java/com/xy/algorithms/<分类>/<题目>.java`）：
+主类（`src/main/java/com/xy/leetcode/<专题>/<题目>.java`）：
 
 ```java
-package com.xy.algorithms.hashtable;
+package com.xy.leetcode.hashtable;
 
 /**
  * LeetCode 1. 两数之和 —— Hot 100 · 哈希表。
@@ -90,7 +102,7 @@ public class TwoSum {
 }
 ```
 
-测试类（`src/test/java/com/xy/algorithms/<分类>/<题目>Test.java`）必须覆盖：
+测试类（`src/test/java/com/xy/leetcode/<专题>/<题目>Test.java`）必须覆盖：
 
 - 题目样例 1 组
 - 边界：空/单元素/全相同/极值（`Integer.MAX_VALUE`、溢出场景）

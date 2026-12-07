@@ -1,4 +1,4 @@
-package com.xy.algorithms.hashtable;
+package com.xy.leetcode.hashtable;
 
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
