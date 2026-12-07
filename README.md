@@ -14,7 +14,7 @@ java-algorithms
 ├── README.md                   工程约定（本文件）
 ├── docs/
 │   ├── roadmap.md              Hot 100 路线图与打卡清单
-│   └── java-from-cpp.md        C++ → Java 迁移速查
+│   └── navigation.md           知识点导航（学习进度总目录）
 └── src
     ├── main/java/com/xy
     │   ├── leetcode/                   刷题题解（Hot 100，按 17 个专题分）
@@ -26,14 +26,14 @@ java-algorithms
     │   │   ├── dynamicprogramming/     含 multidimensional 子包
     │   │   ├── technique/
     │   │   └── common/datastructure/   ListNode / TreeNode，全仓库唯一来源
-    │   ├── datastructure/              手写数据结构（对应 STL 容器）
+    │   ├── datastructure/              手写数据结构
     │   │   ├── linear/                 动态数组、单/双链表、栈、队列、双端队列
     │   │   ├── hash/                   哈希表（拉链法 / 开放寻址）、LRU
     │   │   ├── heap/                   二叉堆、优先队列
     │   │   ├── tree/                   二叉树遍历、BST、AVL、Trie
     │   │   ├── graph/                  邻接表/矩阵、BFS/DFS、拓扑排序、最短路、MST
     │   │   └── disjointset/            并查集
-    │   └── algorithm/                  手写算法（对应 C++ 的 algorithm 头文件）
+    │   └── algorithm/                  手写算法
     │       ├── sort/                   9 种排序
     │       ├── search/                 二分查找模板
     │       ├── dynamicprogramming/     线性 / 背包 / 区间 / 树形 DP
@@ -44,8 +44,8 @@ java-algorithms
 
 > 三个平级包，职责互不重叠：
 > - `com.xy.leetcode` —— Hot 100 题解，按 17 个专题归类，题号见 `docs/roadmap.md`
-> - `com.xy.datastructure` —— 手写数据结构，对应 C++ 的 STL 容器
-> - `com.xy.algorithm` —— 手写算法，对应 C++ 的 `<algorithm>`
+> - `com.xy.datastructure` —— 手写数据结构，对标 JDK 集合框架的实现原理
+> - `com.xy.algorithm` —— 手写算法，知识点清单见 `docs/navigation.md`
 >
 > 三者都是 `public` 类，跨包直接 `import` 调用即可，包不影响能否互相引用。
 

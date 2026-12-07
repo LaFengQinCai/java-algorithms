@@ -6,15 +6,14 @@ import java.util.Iterator;
 import java.util.NoSuchElementException;
 
 /**
- * 手写动态数组。
+ * 手写动态数组：底层是一块会按需扩容的 {@code int[]}。
  *
- * <p><b>C++ 对应</b>：{@code std::vector<int>}
- * <b>Java 对应</b>：{@code java.util.ArrayList<Integer>}
+ * <p>为什么用 {@code int} 而不是泛型：Java 泛型不支持基本类型，
+ * {@code ArrayList<Integer>} 每次 add/get 都要装箱拆箱。算法题里对性能敏感的数组
+ * 一律用 {@code int[]} 或本类，不要用 {@code List<Integer>}。
  *
- * <p>为什么手写 {@code int} 版本而不是直接用 {@code ArrayList<Integer>}：
- * Java 泛型不支持基本类型，{@code ArrayList<Integer>} 每次 add/get 都要装箱拆箱，
- * 而 C++ 的 {@code vector<int>} 是模板特化、零开销。算法题里对性能敏感的数组用 {@code int[]}
- * 或本类，不要用 {@code List<Integer>}。
+ * <p>JDK 对照：{@code java.util.ArrayList}。本类与它的差异是不实现 {@code List} 接口、
+ * 只支持 {@code int}、省略了序列化与批量操作，核心实现思路一致。
  *
  * <p>操作复杂度：
  * <ul>

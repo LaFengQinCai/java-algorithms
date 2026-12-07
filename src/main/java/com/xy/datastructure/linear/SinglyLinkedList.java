@@ -4,10 +4,10 @@ import java.util.Iterator;
 import java.util.NoSuchElementException;
 
 /**
- * 手写单向链表（带头节点 + 尾指针）。
+ * 手写单向链表（哨兵节点 + 尾指针）。
  *
- * <p><b>C++ 对应</b>：{@code struct Node { int v; Node* next; }} 手写挂链
- * <b>Java 对应</b>：{@code java.util.LinkedList}（那是双向链表，本类只做单向）
+ * <p>JDK 对照：{@code java.util.LinkedList} 是双向链表。本类只做单向，
+ * 目的是把「单链表能做什么、不能做什么」的边界讲清楚。
  *
  * <p>两个设计要点：
  * <ul>
