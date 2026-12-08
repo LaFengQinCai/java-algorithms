@@ -46,10 +46,10 @@
 
 | 状态 | 知识点 | 实现类 | 核心要点 |
 | :--: | --- | --- | --- |
-| ⬜ | 二叉树遍历 | `BinaryTreeTraversal` | 前/中/后序的递归与迭代写法；层序即 BFS |
-| ⬜ | 二叉搜索树 | `BinarySearchTree` | 中序有序；删除分叶子/单子/双子三种情况；退化成链是 O(n) |
-| ⬜ | AVL 树 | `AvlTree` | 四种旋转；平衡因子；插入删除后回溯调整 |
-| ⬜ | 前缀树 | `Trie` | 插入/查找/前缀匹配；空间换时间 |
+| ✅ | 二叉树遍历 | [`BinaryTreeTraversal`](../src/main/java/com/xy/datastructure/tree/BinaryTreeTraversal.java) | 前/中/后序的递归与迭代写法；层序即 BFS；后序可「根右左」后反转 |
+| ✅ | 二叉搜索树 | [`BinarySearchTree`](../src/main/java/com/xy/datastructure/tree/BinarySearchTree.java) | 中序有序；删除分叶子/单孩子/双孩子；升序插入会退化成链 O(n) |
+| ✅ | AVL 树 | [`AvlTree`](../src/main/java/com/xy/datastructure/tree/AvlTree.java) | 四种旋转（LL/RR/LR/RL）；缓存高度；插入删除后回溯调整 |
+| ✅ | 前缀树 | [`Trie`](../src/main/java/com/xy/datastructure/tree/Trie.java) | 26 叉数组；插入/查找/前缀匹配都 O(L)；空间换时间 |
 
 ### 1.5 图 · `com.xy.datastructure.graph`
 
