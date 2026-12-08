@@ -39,8 +39,8 @@
 
 | 状态 | 知识点 | 实现类 | 核心要点 |
 | :--: | --- | --- | --- |
-| ⬜ | 二叉堆 | `BinaryHeap` | 数组存储，下标 2i+1/2i+2；上浮下沉；建堆 O(n)、增删 O(log n) |
-| ⬜ | 优先队列 | `PriorityQueueByHeap` | 堆的包装；比较器；`poll` 有序、遍历无序 |
+| ✅ | 二叉堆 | [`BinaryHeap`](../src/main/java/com/xy/datastructure/heap/BinaryHeap.java) | 数组存储，下标 2i+1/2i+2；上浮下沉；建堆 O(n)、增删 O(log n) |
+| ✅ | 优先队列 | [`PriorityQueueByHeap`](../src/main/java/com/xy/datastructure/heap/PriorityQueueByHeap.java) | 堆 + 队列语义；默认最小值优先，`poll` 有序、遍历无序 |
 
 ### 1.4 树 · `com.xy.datastructure.tree`
 
