@@ -88,17 +88,17 @@
 
 | 状态 | 知识点 | 实现类 | 核心要点 |
 | :--: | --- | --- | --- |
-| ⬜ | 二分三种模板 | `BinarySearch` | 找值、找左边界、找右边界；区间定义决定 `left <= right` 还是 `<` |
-| ⬜ | 二分变形 | `BinarySearchVariants` | 旋转数组、峰值、答案二分（对结果域二分） |
+| ✅ | 二分三种模板 | [`BinarySearch`](../src/main/java/com/xy/algorithm/search/BinarySearch.java) | 找值（闭区间）与上下界（半开区间）；`mid` 用 `left + ((right-left)>>>1)` 防溢出 |
+| ✅ | 二分变形 | [`BinarySearchVariants`](../src/main/java/com/xy/algorithm/search/BinarySearchVariants.java) | 旋转数组找值/找最小、峰值、插入位置、答案二分（整数平方根） |
 
 ### 2.3 动态规划 · `com.xy.algorithm.dynamicprogramming`
 
 | 状态 | 知识点 | 实现类 | 核心要点 |
 | :--: | --- | --- | --- |
-| ⬜ | 线性 DP | `LinearDp` | 爬楼梯、打家劫舍、股票系列；先定义状态再写转移 |
-| ⬜ | 背包问题 | `Knapsack` | 0-1 背包倒序遍历、完全背包正序遍历、多重背包 |
-| ⬜ | 区间 DP | `IntervalDp` | 按区间长度枚举；最长回文子序列、石子合并 |
-| ⬜ | 树形 DP | `TreeDp` | 后序遍历合并子树信息 |
+| ✅ | 线性 DP | [`LinearDp`](../src/main/java/com/xy/algorithm/dynamicprogramming/LinearDp.java) | 爬楼梯、打家劫舍、最大子数组和、LIS、股票；状态定义是第一步 |
+| ✅ | 背包问题 | [`Knapsack`](../src/main/java/com/xy/algorithm/dynamicprogramming/Knapsack.java) | 0-1 背包倒序、完全背包正序；分割等和子集是 0-1 的变形 |
+| ✅ | 区间 DP | [`IntervalDp`](../src/main/java/com/xy/algorithm/dynamicprogramming/IntervalDp.java) | 按区间长度枚举；回文类比两端，合并类枚举分割点 |
+| ✅ | 树形 DP | [`TreeDp`](../src/main/java/com/xy/algorithm/dynamicprogramming/TreeDp.java) | 后序遍历汇总子树；最大路径和、树上打家劫舍、直径 |
 
 ### 2.4 贪心 · `com.xy.algorithm.greedy`
 
