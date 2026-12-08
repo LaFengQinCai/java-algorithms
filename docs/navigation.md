@@ -55,12 +55,12 @@
 
 | 状态 | 知识点 | 实现类 | 核心要点 |
 | :--: | --- | --- | --- |
-| ⬜ | 邻接表 | `AdjacencyListGraph` | 稀疏图首选；遍历邻居 O(度数) |
-| ⬜ | 邻接矩阵 | `AdjacencyMatrixGraph` | 稠密图或需 O(1) 判边；空间 O(V²) |
-| ⬜ | 图的遍历 | `GraphTraversal` | BFS 求无权最短路；DFS 求连通分量与环 |
-| ⬜ | 拓扑排序 | `TopologicalSort` | Kahn（入度）与 DFS 两种；顺便判环 |
-| ⬜ | 最短路 | `ShortestPath` | Dijkstra（非负权）、Bellman-Ford（负权）、Floyd（全源） |
-| ⬜ | 最小生成树 | `MinimumSpanningTree` | Kruskal（排序 + 并查集）、Prim（堆优化） |
+| ✅ | 邻接表 | [`AdjacencyListGraph`](../src/main/java/com/xy/datastructure/graph/AdjacencyListGraph.java) | 稀疏图首选；遍历邻居 O(顶点度数)；判边 O(度数) |
+| ✅ | 邻接矩阵 | [`AdjacencyMatrixGraph`](../src/main/java/com/xy/datastructure/graph/AdjacencyMatrixGraph.java) | 稠密图或需 O(1) 判边；空间 O(V²)；0 表示无边 |
+| ✅ | 图的遍历 | [`GraphTraversal`](../src/main/java/com/xy/datastructure/graph/GraphTraversal.java) | BFS 逐层（无权最短路）；DFS 求连通分量 |
+| ✅ | 拓扑排序 | [`TopologicalSort`](../src/main/java/com/xy/datastructure/graph/TopologicalSort.java) | Kahn 入度法 + DFS 三色标记；顺便判环 |
+| ✅ | 最短路 | [`ShortestPath`](../src/main/java/com/xy/datastructure/graph/ShortestPath.java) | Dijkstra（非负权）、Bellman-Ford（负权 + 负环）、Floyd（全源） |
+| ✅ | 最小生成树 | [`MinimumSpanningTree`](../src/main/java/com/xy/datastructure/graph/MinimumSpanningTree.java) | Kruskal（排序 + 并查集）、Prim（堆优化）；不连通返回森林 |
 
 ### 1.6 并查集 · `com.xy.datastructure.disjointset`
 
