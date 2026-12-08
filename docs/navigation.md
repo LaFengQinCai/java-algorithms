@@ -31,9 +31,9 @@
 
 | 状态 | 知识点 | 实现类 | 核心要点 |
 | :--: | --- | --- | --- |
-| ⬜ | 链地址法 | `ChainedHashMap` | 冲突挂链；负载因子 0.75 触发扩容与 rehash |
-| ⬜ | 开放寻址法 | `OpenAddressingHashMap` | 线性探测；删除要留墓碑标记 |
-| ⬜ | LRU 缓存 | `LruCache` | HashMap + 双链表，读写与淘汰都 O(1) |
+| ✅ | 链地址法 | [`ChainedHashMap`](../src/main/java/com/xy/datastructure/hash/ChainedHashMap.java) | 冲突挂链；2 的幂容量 + 哈希扰动；负载因子 0.75 触发翻倍扩容 |
+| ✅ | 开放寻址法 | [`OpenAddressingHashMap`](../src/main/java/com/xy/datastructure/hash/OpenAddressingHashMap.java) | 线性探测；删除必须留墓碑，插入优先复用墓碑 |
+| ✅ | LRU 缓存 | [`LruCache`](../src/main/java/com/xy/datastructure/hash/LruCache.java) | HashMap + 双链表，读写与淘汰都 O(1) |
 
 ### 1.3 堆与优先队列 · `com.xy.datastructure.heap`
 
