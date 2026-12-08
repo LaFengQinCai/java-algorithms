@@ -22,10 +22,10 @@
 | :--: | --- | --- | --- |
 | ✅ | 动态数组 | [`IntArrayList`](../src/main/java/com/xy/datastructure/linear/IntArrayList.java) | 1.5 倍扩容；尾部追加均摊 O(1)；中间插入 O(n) 要搬移 |
 | ✅ | 单向链表 | [`SinglyLinkedList`](../src/main/java/com/xy/datastructure/linear/SinglyLinkedList.java) | 哨兵节点统一头/中操作；尾指针让 addLast 变 O(1)，removeLast 仍 O(n) |
-| ⬜ | 双向链表 | `DoublyLinkedList` | 头尾都能 O(1) 增删；代价是每个节点多存一个引用 |
-| ⬜ | 栈 | `ArrayStack` | LIFO；数组实现，push/pop 均摊 O(1) |
-| ⬜ | 队列 | `LinkedQueue` | FIFO；头删尾插，两个指针操作都是 O(1) |
-| ⬜ | 双端队列 | `ArrayDequeImpl` | 环形数组，头尾都能 O(1) 进出 |
+| ✅ | 双向链表 | [`DoublyLinkedList`](../src/main/java/com/xy/datastructure/linear/DoublyLinkedList.java) | 头尾都能 O(1) 增删；代价是每个节点多存一个引用 |
+| ✅ | 栈 | [`ArrayStack`](../src/main/java/com/xy/datastructure/linear/ArrayStack.java) | LIFO；数组实现，push/pop 均摊 O(1) |
+| ✅ | 队列 | [`LinkedQueue`](../src/main/java/com/xy/datastructure/linear/LinkedQueue.java) | FIFO；头删尾插，两个指针操作都是 O(1) |
+| ✅ | 双端队列 | [`ArrayDequeImpl`](../src/main/java/com/xy/datastructure/linear/ArrayDequeImpl.java) | 环形数组，两端 O(1) 进出；下标回绕必须用 `Math.floorMod` |
 
 ### 1.2 哈希表 · `com.xy.datastructure.hash`
 
