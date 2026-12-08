@@ -66,7 +66,7 @@
 
 | 状态 | 知识点 | 实现类 | 核心要点 |
 | :--: | --- | --- | --- |
-| ⬜ | 并查集 | `DisjointSet` | 路径压缩 + 按秩合并，均摊接近 O(1)；判连通、判环、Kruskal |
+| ✅ | 并查集 | [`DisjointSet`](../src/main/java/com/xy/datastructure/disjointset/DisjointSet.java) | 路径压缩 + 按秩合并，均摊 O(α(n))；判连通、判环、Kruskal |
 
 ---
 
