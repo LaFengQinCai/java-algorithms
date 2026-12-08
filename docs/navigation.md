@@ -104,17 +104,17 @@
 
 | 状态 | 知识点 | 实现类 | 核心要点 |
 | :--: | --- | --- | --- |
-| ⬜ | 区间调度 | `IntervalScheduling` | 按右端点排序后选不相交区间 |
-| ⬜ | 跳跃 / 覆盖 | `JumpGameModels` | 维护当前最远可达位置 |
-| ⬜ | 分配与排序贪心 | `GreedyPatterns` | 排序后错位匹配；证明思路是交换论证 |
+| ✅ | 区间调度 | [`IntervalScheduling`](../src/main/java/com/xy/algorithm/greedy/IntervalScheduling.java) | 按右端点排序后选不相交区间；正确性靠交换论证 |
+| ✅ | 跳跃 / 覆盖 | [`JumpGameModels`](../src/main/java/com/xy/algorithm/greedy/JumpGameModels.java) | 维护最远可达范围；最少跳数相当于用 O(1) 空间做 BFS 分层 |
+| ✅ | 分配与排序贪心 | [`GreedyPatterns`](../src/main/java/com/xy/algorithm/greedy/GreedyPatterns.java) | 饼干分配、划分字母区间、分发糖果（双向贪心） |
 
 ### 2.5 回溯 · `com.xy.algorithm.backtracking`
 
 | 状态 | 知识点 | 实现类 | 核心要点 |
 | :--: | --- | --- | --- |
-| ⬜ | 排列 / 组合 / 子集 | `BacktrackingBasics` | 「选或不选」的决策树；去重要先排序再跳过重复 |
-| ⬜ | 网格与棋盘 | `GridBacktracking` | N 皇后、单词搜索；标记访问与撤销 |
-| ⬜ | 切割问题 | `PartitionBacktracking` | 回文分割；在切割点处递归 |
+| ✅ | 排列 / 组合 / 子集 | [`BacktrackingBasics`](../src/main/java/com/xy/algorithm/backtracking/BacktrackingBasics.java) | 「选或不选」决策树；去重要先排序再跳过同层重复值 |
+| ✅ | 网格与棋盘 | [`GridBacktracking`](../src/main/java/com/xy/algorithm/backtracking/GridBacktracking.java) | N 皇后（三个布尔数组做约束传播）、单词搜索（原地标记与撤销） |
+| ✅ | 切割问题 | [`PartitionBacktracking`](../src/main/java/com/xy/algorithm/backtracking/PartitionBacktracking.java) | 回文分割、复原 IP；在切点处递归并剪枝 |
 
 ---
 
