@@ -76,13 +76,13 @@
 
 | 状态 | 知识点 | 实现类 | 核心要点 |
 | :--: | --- | --- | --- |
-| ⬜ | 冒泡 / 选择 / 插入 | `BasicSorts` | O(n²)；插入排序对近乎有序数据最快 |
-| ⬜ | 希尔排序 | `ShellSort` | 插入排序的增量版本，突破 O(n²) |
-| ⬜ | 归并排序 | `MergeSort` | 稳定 O(n log n)，额外空间 O(n) |
-| ⬜ | 快速排序 | `QuickSort` | 平均 O(n log n)、最差 O(n²)；随机基准防有序退化 |
-| ⬜ | 堆排序 | `HeapSort` | O(n log n)、原地、不稳定 |
-| ⬜ | 计数 / 基数排序 | `CountingSort` / `RadixSort` | 非比较排序；受值域或位数限制 |
-| ⬜ | 排序总览 | 对照表 | 复杂度、稳定性、适用场景一次性横向比较 |
+| ✅ | 冒泡 / 选择 / 插入 | [`BasicSorts`](../src/main/java/com/xy/algorithm/sort/BasicSorts.java) | O(n²)；插入排序对近乎有序数据最快，是工业排序的小规模兜底 |
+| ✅ | 希尔排序 | [`ShellSort`](../src/main/java/com/xy/algorithm/sort/ShellSort.java) | 插入排序的增量版本，先大步长再缩小，突破 O(n²) |
+| ✅ | 归并排序 | [`MergeSort`](../src/main/java/com/xy/algorithm/sort/MergeSort.java) | 稳定 O(n log n)，额外空间 O(n)；递归与迭代两版 |
+| ✅ | 快速排序 | [`QuickSort`](../src/main/java/com/xy/algorithm/sort/QuickSort.java) | 平均 O(n log n)、最差 O(n²)；随机基准 + 小数组切插入 |
+| ✅ | 堆排序 | [`HeapSort`](../src/main/java/com/xy/algorithm/sort/HeapSort.java) | 原地且最坏 O(n log n)，代价是缓存不友好 |
+| ✅ | 计数 / 基数排序 | [`CountingSort`](../src/main/java/com/xy/algorithm/sort/CountingSort.java) · [`RadixSort`](../src/main/java/com/xy/algorithm/sort/RadixSort.java) | 非比较排序；计数受限值域，基数按字节 4 轮 + 符号位翻转 |
+| ✅ | 排序总览 | [`SortingAlgorithm`](../src/main/java/com/xy/algorithm/sort/SortingAlgorithm.java) | 九种算法的最佳/平均/最坏、空间、稳定性集中成枚举 |
 
 ### 2.2 查找 · `com.xy.algorithm.search`
 
